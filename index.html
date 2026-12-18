@@ -180,7 +180,7 @@
         <p class="cmd"><span class="cmd__ps1">trench9@studio</span> <span class="cmd__dim">~</span> <span class="cmd__sig">%</span> <span class="cmd__text">ls -lh ./work</span></p>
         <div class="section-head">
           <h2 class="section-title" id="work-title">Built to be explored.</h2>
-          <p class="section-lede">A few recent builds from the workbench: a data story, a generative toy, and a tool that makes on-call less painful.</p>
+          <p class="section-lede">A few recent builds from the workbench: a data story, a generative toy, and a tool that makes on-call less painful. Open any card to read the case study and try the demo.</p>
         </div>
 
         <div class="work-grid">
@@ -221,6 +221,8 @@ depth 10,935 m  /  status: holding</pre>
               <li>scrollytelling</li>
               <li>data viz</li>
             </ul>
+            <span class="project__cta" aria-hidden="true"><span class="project__cta-mark">&gt;_</span> open case study</span>
+            <button class="project__open" type="button" data-project-open="abyssal" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Open Abyssal case study and demo"></button>
           </article>
 
           <article class="project project--small" aria-labelledby="project-garden">
@@ -248,6 +250,8 @@ depth 10,935 m  /  status: holding</pre>
               <li>generative</li>
               <li>toy</li>
             </ul>
+            <span class="project__cta" aria-hidden="true"><span class="project__cta-mark">&gt;_</span> open case study</span>
+            <button class="project__open" type="button" data-project-open="garden" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Open Packet Garden case study and demo"></button>
           </article>
 
           <article class="project project--small" aria-labelledby="project-shiftdesk">
@@ -286,6 +290,8 @@ depth 10,935 m  /  status: holding</pre>
               <li>dashboard</li>
               <li>ux</li>
             </ul>
+            <span class="project__cta" aria-hidden="true"><span class="project__cta-mark">&gt;_</span> open case study</span>
+            <button class="project__open" type="button" data-project-open="shiftdesk" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Open Shift Desk case study and demo"></button>
           </article>
         </div>
       </div>
@@ -348,5 +354,19 @@ depth 10,935 m  /  status: holding</pre>
       </nav>
     </div>
   </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="pd-title">
+    <div class="pd__bar">
+      <span class="pd__tag" aria-hidden="true">t9</span>
+      <span class="pd__path" id="pd-path">~/work/abyssal</span>
+      <button class="pd__close" id="pd-close" type="button"><span class="pd__esc" aria-hidden="true">[esc]</span> close</button>
+    </div>
+    <div class="pd__body" id="pd-body"></div>
+    <div class="pd__foot">
+      <button class="pd__nav" id="pd-prev" type="button" aria-label="Previous project">&lt;- prev</button>
+      <span class="pd__count" id="pd-count" aria-hidden="true">01 / 03</span>
+      <button class="pd__nav" id="pd-next" type="button" aria-label="Next project">next -&gt;</button>
+    </div>
+  </dialog>
 </body>
 </html>
