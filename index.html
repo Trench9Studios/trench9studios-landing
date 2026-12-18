@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="signal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trench9Studios — Software that holds up under pressure</title>
+  <meta name="description" content="Trench9Studios is an independent software studio. We design and build fast websites, useful tools, and odd experiments for the open web.">
+  <meta name="theme-color" content="#04171d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2304161c'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%23ff7a3d' stroke-width='4'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%23ff7a3d'%3Et9%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/JetBrains/JetBrainsMono@master/fonts/webfonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top" aria-label="Trench9Studios, back to top">
+        <span class="brand__mark" aria-hidden="true">t9</span>
+        <span class="brand__name">trench9studios</span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#services">./services</a>
+        <a href="#work">./work</a>
+        <a href="#process">./process</a>
+        <a href="#contact">./contact</a>
+      </nav>
+      <a class="status" href="#contact">
+        <span class="status__dot" aria-hidden="true"></span>
+        open for projects
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="field" aria-hidden="true">
+        <div id="particles-js"></div>
+        <canvas id="ascii-field"></canvas>
+      </div>
+      <canvas id="sonar-field" aria-hidden="true"></canvas>
+
+      <div class="wrap hero__inner">
+        <div class="hero__intro">
+          <h1 class="sr-only" id="hero-title">Trench9Studios. Software that holds up under pressure.</h1>
+
+          <div class="wordmark wordmark--desktop" aria-hidden="true">
+            <pre class="wordmark__trench">████████╗██████╗ ███████╗███╗   ██╗ ██████╗██╗  ██╗
+╚══██╔══╝██╔══██╗██╔════╝████╗  ██║██╔════╝██║  ██║
+   ██║   ██████╔╝█████╗  ██╔██╗ ██║██║     ███████║
+   ██║   ██╔══██╗██╔══╝  ██║╚██╗██║██║     ██╔══██║
+   ██║   ██║  ██║███████╗██║ ╚████║╚██████╗██║  ██║
+   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝</pre>
+            <pre class="wordmark__nine"> █████╗
+██╔══██╗
+╚██████║
+ ╚═══██║
+ █████╔╝
+ ╚════╝</pre>
+          </div>
+
+          <div class="wordmark-mobile" aria-hidden="true">
+            <pre class="wordmark-mobile__trench">█████ ████  ████ █  █  ███ █  █
+  █   █  █  █    ██ █ █    █  █
+  █   ████  ███  █ ██ █    ████
+  █   █ █   █    █  █ █    █  █
+  █   █  █  ████ █  █  ███ █  █</pre>
+            <div class="wordmark-mobile__row">
+              <pre class="wordmark-mobile__nine"> █████╗
+██╔══██╗
+╚██████║
+ ╚═══██║
+ █████╔╝
+ ╚════╝</pre>
+              <p class="wordmark-mobile__note">
+                <span>independent software studio</span>
+                <span class="wordmark-mobile__dim">design + build + ship</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="hero__strip" aria-hidden="true">
+            <span>independent software studio</span>
+            <span>design + build + ship</span>
+          </div>
+        </div>
+
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="hero__claim">Software that holds up under pressure.<span class="hero__caret" aria-hidden="true"></span></p>
+            <p class="hero__lede">We design and build fast websites, useful tools, and odd experiments for the open web. <span class="hero__motto">Small on purpose. Deep by default.</span></p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Start a project</a>
+              <a class="btn btn--ghost" href="#work">See the work</a>
+            </div>
+            <p class="hero__hint"><span aria-hidden="true">#</span> the terminal is live. type <code>help</code>.</p>
+          </div>
+
+          <div class="terminal" id="terminal" aria-label="Interactive terminal">
+            <div class="terminal__bar">
+              <span class="terminal__tag" aria-hidden="true">t9</span>
+              <span class="terminal__title">visitor@trench9: ~/studio</span>
+              <span class="terminal__meta" aria-hidden="true">t9-sh 0.9.1</span>
+            </div>
+
+            <div class="terminal__screen" id="term-output" role="log" aria-live="polite" aria-label="Terminal output">
+              <div class="term__line term__line--dim">t9-sh 0.9.1 / tty01 / ready</div>
+              <div class="term__line"><span class="t-ok">[ok]</span> particles linked. sonar online.</div>
+              <div class="term__line term__echo"><span class="t-user">visitor</span><span class="t-punc">@</span><span class="t-host">trench9</span><span class="t-punc">:</span><span class="t-path">~</span><span class="t-punc"> $ </span><span class="t-cmd">./hello</span></div>
+              <div class="term__line"><span class="t-strong">Trench9Studios</span> <span class="t-muted">/ independent software studio</span></div>
+              <div class="term__line">Software that holds up under pressure.</div>
+              <div class="term__line term__line--dim">Choose a command below, or type one.</div>
+            </div>
+
+            <form class="terminal__form" id="term-form" autocomplete="off">
+              <label class="sr-only" for="term-input">Terminal command</label>
+              <span class="terminal__prompt" aria-hidden="true"><span class="t-user">visitor</span><span class="t-punc">@</span><span class="t-host">trench9</span><span class="t-punc">:</span><span class="t-path">~</span><span class="t-punc"> $</span></span>
+              <input class="terminal__input" id="term-input" name="command" type="text" inputmode="text" enterkeyhint="send" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="type a command">
+              <button class="sr-only" type="submit">Run command</button>
+            </form>
+
+            <div class="terminal__chips" role="group" aria-label="Quick commands">
+              <span class="terminal__chips-label" aria-hidden="true">try:</span>
+              <button class="chip" type="button" data-cmd="help">help</button>
+              <button class="chip" type="button" data-cmd="ls">ls</button>
+              <button class="chip" type="button" data-cmd="work">work</button>
+              <button class="chip" type="button" data-cmd="whoami">whoami</button>
+              <button class="chip" type="button" data-cmd="neofetch">neofetch</button>
+              <button class="chip" type="button" data-cmd="ping">ping</button>
+              <button class="chip" type="button" data-cmd="theme">theme</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <p class="cmd"><span class="cmd__ps1">trench9@studio</span> <span class="cmd__dim">~</span> <span class="cmd__sig">%</span> <span class="cmd__text">tree ./services</span></p>
+        <div class="section-head">
+          <h2 class="section-title" id="services-title">Design and engineering, under one roof.</h2>
+          <p class="section-lede">We take on the whole build, or drop in where you need an extra pair of hands. Every project gets senior attention and a short feedback loop.</p>
+        </div>
+
+        <ul class="tree">
+          <li class="tree__root" aria-hidden="true">.</li>
+          <li class="tree__item">
+            <span class="tree__branch" aria-hidden="true">├──</span>
+            <span class="tree__name">web/</span>
+            <span class="tree__desc">Fast, accessible sites that do not look like templates.</span>
+          </li>
+          <li class="tree__item">
+            <span class="tree__branch" aria-hidden="true">├──</span>
+            <span class="tree__name">product/</span>
+            <span class="tree__desc">Web apps, dashboards and tools people open every day.</span>
+          </li>
+          <li class="tree__item">
+            <span class="tree__branch" aria-hidden="true">├──</span>
+            <span class="tree__name">toybox/</span>
+            <span class="tree__desc">Particle fields, ASCII art and other interactive experiments.</span>
+          </li>
+          <li class="tree__item">
+            <span class="tree__branch" aria-hidden="true">└──</span>
+            <span class="tree__name">glue/</span>
+            <span class="tree__desc">Small automations and AI helpers that remove boring work.</span>
+          </li>
+        </ul>
+
+        <p class="section-note"><span aria-hidden="true">#</span>The stack changes with the job. The standards do not: fast, accessible, easy to own.</p>
+      </div>
+    </section>
+
+    <section class="section section--work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <p class="cmd"><span class="cmd__ps1">trench9@studio</span> <span class="cmd__dim">~</span> <span class="cmd__sig">%</span> <span class="cmd__text">ls -lh ./work</span></p>
+        <div class="section-head">
+          <h2 class="section-title" id="work-title">Built to be explored.</h2>
+          <p class="section-lede">A few recent builds from the workbench: a data story, a generative toy, and a tool that makes on-call less painful.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="project project--feature" aria-labelledby="project-abyssal">
+            <div class="project__bar">
+              <span class="project__path">~/work/abyssal</span>
+              <span class="project__meta">2026 / data story</span>
+            </div>
+            <h3 id="project-abyssal">Abyssal</h3>
+            <p class="project__desc">An interactive descent through the ocean's five zones, built around live sonar pings and real depth data.</p>
+            <div class="project__art-wrap" aria-hidden="true">
+<pre class="project__art project__art--wide project__art--has-narrow">    0 m ┤   .                   .                  .
+        │             .-~~~-.                 .-~~~-.
+  200 m ┤   .       /  _   _\               &lt;  o o  )&gt;   .
+        │          | (o) (o) |          .     `~~~-'
+  400 m ┤           \   __   /    . o O               .
+        │   .      `-.____.-'        .       .-~~~-.
+  600 m ┤          .-~~~-.      .          &lt;  o o  )&gt;    .
+        │  .    &lt;  o o  )&gt;        .          `~~~-'  .
+  800 m ┤   .      `~~~-'        .               .      .
+        │ ~~~~~~~--..~~~~~~~~~~~~~~~~~~--..~~~~~~~~~~~~~~~
+ 9000 m ┤  ..           .   .       .          .       ~
+        └──────────────────────────────────────────────────────────
+          depth 10,935 m  /  status: holding</pre>
+<pre class="project__art project__art--narrow">         .-~~~-.           .-~~~-.
+  .     /  _   _\        &lt;  o o  )&gt; .
+       | (o) (o) |   .     `~~~-'
+        \   __   /  . o O           .
+  .    `-.____.-'    .    .-~~~-.
+    .-~~~-.   .         &lt;  o o  )&gt;   .
+  &lt;  o o  )&gt;   .          `~~~-'   .
+    `~~~-'    .      .              .
+~~~~~~--..~~~~~~~~~~~~~~~--..~~~~~~~~
+depth 10,935 m  /  status: holding</pre>
+            </div>
+            <ul class="project__tags" aria-label="Project tags">
+              <li>canvas</li>
+              <li>scrollytelling</li>
+              <li>data viz</li>
+            </ul>
+          </article>
+
+          <article class="project project--small" aria-labelledby="project-garden">
+            <div class="project__bar">
+              <span class="project__path">~/work/packet-garden</span>
+              <span class="project__meta">2025 / experiment</span>
+            </div>
+            <h3 id="project-garden">Packet Garden</h3>
+            <p class="project__desc">A browser toy where network packets grow into a strange little garden. Equal parts useful and useless.</p>
+            <div class="project__art-wrap" aria-hidden="true">
+<pre class="project__art project__art--wide">         .-""-.            .-""-.
+        (  **  )          (  //  )
+         `-. .-'            `-. .-'
+        .---' '---.       .---' '---.
+       (  ~leaf~  )     (  ~node~  )
+        `---. .---'       `---. .---'
+         .--' '--.       .--' '--.
+        /  .-""-. \     /  .-""-. \
+       (  ( data ) )   (  ( ping ) )
+        \  `----' /     \  `----' /
+    ~~~~~`------'~~~~~~~~~`------'~~~~</pre>
+            </div>
+            <ul class="project__tags" aria-label="Project tags">
+              <li>websockets</li>
+              <li>generative</li>
+              <li>toy</li>
+            </ul>
+          </article>
+
+          <article class="project project--small" aria-labelledby="project-shiftdesk">
+            <div class="project__bar">
+              <span class="project__path">~/work/shift-desk</span>
+              <span class="project__meta">2025 / product</span>
+            </div>
+            <h3 id="project-shiftdesk">Shift Desk</h3>
+            <p class="project__desc">A calm incident dashboard for small on-call teams. Quiet by default, loud only when it matters.</p>
+            <div class="project__art-wrap" aria-hidden="true">
+<pre class="project__art project__art--wide project__art--has-narrow">  ┌─ shift desk ──────────────────────────────┐
+  │                                           │
+  │ on-call       load      trend             │
+  │ @maya         ████░     ▂▃▅▆              │
+  │ @jon          ██░░░     ▆▅▃▂              │
+  │ @priya        ██████    ▅▅▆▇              │
+  │                                           │
+  ├───────────────────────────────────────────┤
+  │ 12 open       0 breached     ok           │
+  └───────────────────────────────────────────┘
+       calm until it is not._</pre>
+<pre class="project__art project__art--narrow">  ┌─ shift desk ──────────────────┐
+  │                               │
+  │ on-call      load     trend   │
+  │ @maya        ████░    ▂▃▅▆    │
+  │ @jon         ██░░░    ▆▅▃▂    │
+  │ @priya       ██████   ▅▅▆▇    │
+  │                               │
+  ├───────────────────────────────┤
+  │ 12 open     0 breached     ok │
+  └───────────────────────────────┘
+       calm until it is not._</pre>
+            </div>
+            <ul class="project__tags" aria-label="Project tags">
+              <li>product</li>
+              <li>dashboard</li>
+              <li>ux</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--process" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <p class="cmd"><span class="cmd__ps1">trench9@studio</span> <span class="cmd__dim">~</span> <span class="cmd__sig">%</span> <span class="cmd__text">history | tail -4</span></p>
+        <div class="section-head">
+          <h2 class="section-title" id="process-title">From messy idea to shipped thing.</h2>
+          <p class="section-lede">A small, clear process. You always know what is happening, what it costs, and what comes next.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__cmd">./listen --hard</span>
+            <span class="step__desc">Bring us the messy version. We ask questions until the real problem is clear.</span>
+          </li>
+          <li class="step">
+            <span class="step__cmd">vim plan.md</span>
+            <span class="step__desc">You get a short plan: scope, milestones, and cost. No 40-page deck.</span>
+          </li>
+          <li class="step">
+            <span class="step__cmd">make prototype</span>
+            <span class="step__desc">Working screens early. We test with real people before we polish.</span>
+          </li>
+          <li class="step">
+            <span class="step__cmd">ship --carefully</span>
+            <span class="step__desc">Launch, docs, handover. Your team can run it without us.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact">
+          <p class="contact__cmd" aria-hidden="true"><span>visitor@trench9</span> ~ % mail hello@trench9studios.com</p>
+          <h2 id="contact-title">Have a strange problem? <br class="contact__br">Good. We like those.</h2>
+          <div class="contact__bottom">
+            <p class="contact__lede">Tell us what you are making, what is in the way, and when it needs to work. Every serious note gets a reply within two working days.</p>
+            <div class="contact__actions">
+              <a class="contact__mail" href="mailto:hello@trench9studios.com?subject=Project%20inquiry">hello@trench9studios.com</a>
+              <button class="contact__copy" id="copy-email" type="button" data-copy="hello@trench9studios.com">copy address</button>
+              <p class="contact__status" id="copy-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__inner">
+      <p class="footer__copy">&copy; <span id="year">2026</span> Trench9Studios</p>
+      <p class="footer__credit">ASCII + particles.js</p>
+      <nav class="footer__links" aria-label="Elsewhere">
+        <a href="https://github.com/Trench9Studios" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
